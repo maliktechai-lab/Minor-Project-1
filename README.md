@@ -1,138 +1,70 @@
-# ResumeAI Scanner
+# Getting Started with Create React App
 
-An AI-powered resume scanner built with React and Claude (Anthropic API). Upload your resume, paste a job description, and get instant analysis of your fit, skill gaps, ATS keywords, recommendations, cover letter, interview questions, and salary estimates.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
----
+## Available Scripts
 
-## Features
+In the project directory, you can run:
 
-- **Match Score** — overall compatibility score with animated ring
-- **Score Breakdown** — sub-scores for Skills, Experience, Education, Keywords
-- **Skills Analysis** — matched, missing, and partial skill matches
-- **ATS Keywords** — found vs. missing ATS keywords
-- **Recommendations** — 6 specific, actionable improvement tips
-- **AI Summary** — professional assessment of candidate fit
-- **Cover Letter Generator** — tailored to the specific role
-- **Interview Questions** — predicted questions with answering hints
-- **Salary Estimate** — estimated range based on role and skills
+### `npm start`
 
----
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-## Quick Start
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-### 1. Clone and install
+### `npm test`
 
-```bash
-git clone <your-repo-url>
-cd resume-scanner
-npm install
-```
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### 2. Set up your API key
+### `npm run build`
 
-```bash
-cp .env.example .env
-```
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-Open `.env` and add your Anthropic API key:
-```
-REACT_APP_ANTHROPIC_API_KEY=sk-ant-...
-```
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-Get your API key at: https://console.anthropic.com
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### 3. Run the app
+### `npm run eject`
 
-```bash
-npm start
-```
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-Opens at http://localhost:3000
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
----
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-## Project Structure
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-```
-src/
-├── App.jsx                    ← Root component & state management
-├── App.module.css             ← App-level styles
-├── index.js                   ← Entry point
-├── index.css                  ← Global CSS variables & reset
-├── components/
-│   ├── Header.jsx             ← Top navigation bar
-│   ├── Header.module.css
-│   ├── InputPanel.jsx         ← Resume upload + job description inputs
-│   ├── InputPanel.module.css
-│   ├── FeatureChips.jsx       ← Toggle chips for analysis features
-│   ├── FeatureChips.module.css
-│   ├── ScoreRing.jsx          ← Animated score ring + sub-score bars
-│   ├── ScoreRing.module.css
-│   ├── Results.jsx            ← Tabbed results dashboard
-│   └── Results.module.css
-└── utils/
-    └── analyzeResume.js       ← Claude API call + prompt builder
-```
+## Learn More
 
----
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-## Deployment
+To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Vercel (recommended)
+### Code Splitting
 
-```bash
-npm install -g vercel
-vercel
-```
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-In the Vercel dashboard, add `REACT_APP_ANTHROPIC_API_KEY` as an environment variable.
+### Analyzing the Bundle Size
 
-### Netlify
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-```bash
-npm run build
-# Drag the build/ folder to app.netlify.com
-```
+### Making a Progressive Web App
 
-Add `REACT_APP_ANTHROPIC_API_KEY` in Site Settings → Environment Variables.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
----
+### Advanced Configuration
 
-## Customization
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Change the model
-In `src/utils/analyzeResume.js`, update the `model` field:
-```js
-model: 'claude-opus-4-20250514',  // More powerful
-model: 'claude-haiku-4-5-20251001', // Faster, cheaper
-```
+### Deployment
 
-### Add more features
-1. Add a new key to `DEFAULT_FEATURES` in `App.jsx`
-2. Add a chip in `FeatureChips.jsx`
-3. Update the prompt in `analyzeResume.js`
-4. Render the result in `Results.jsx`
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-### Style customization
-All colors are CSS variables in `src/index.css`. Change `--clr-accent` to rebrand the app.
+### `npm run build` fails to minify
 
----
-
-## Security Note
-
-The API key is used directly from the browser in this setup (fine for personal use / demos). For a production app with real users, move the API call to a backend server (Express, Next.js API routes, etc.) so the key is never exposed to clients.
-
----
-
-## Tech Stack
-
-- **React 18** — UI framework
-- **CSS Modules** — scoped styles
-- **Anthropic Claude API** — AI analysis engine
-- **Google Fonts** — Syne + DM Sans typography
-
----
-
-## License
-
-MIT — use freely, modify as you like.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

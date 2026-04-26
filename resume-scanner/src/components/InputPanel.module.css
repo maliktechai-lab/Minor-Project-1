@@ -1,0 +1,136 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: var(--clr-card);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--clr-muted);
+}
+
+.dropZone {
+  border: 1.5px dashed var(--clr-border-md);
+  border-radius: var(--radius-md);
+  padding: 28px 20px;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+  margin-bottom: 14px;
+  min-height: 130px;
+  justify-content: center;
+}
+
+.dropZone:hover {
+  border-color: var(--clr-accent);
+  background: var(--clr-accent-bg);
+}
+
+.dropZone.dragging {
+  border-color: var(--clr-accent);
+  background: rgba(124, 111, 255, 0.18);
+}
+
+.dropZone.hasFile {
+  border-style: solid;
+  border-color: var(--clr-green);
+  background: var(--clr-green-bg);
+}
+
+.uploadIcon {
+  color: var(--clr-muted);
+  opacity: 0.7;
+}
+
+.fileIcon {
+  color: var(--clr-green);
+}
+
+.dropText {
+  font-size: 13.5px;
+  color: var(--clr-muted);
+  line-height: 1.5;
+}
+
+.dropText strong {
+  color: var(--clr-text);
+  font-weight: 500;
+}
+
+.dropHint {
+  font-size: 12px;
+  color: var(--clr-hint);
+}
+
+.fileNameText {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--clr-green);
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.changeText {
+  font-size: 12px;
+  color: var(--clr-hint);
+}
+
+.textarea {
+  width: 100%;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  color: var(--clr-text);
+  font-size: 13.5px;
+  line-height: 1.65;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s;
+  min-height: 180px;
+}
+
+.textarea:focus {
+  border-color: var(--clr-accent);
+  background: rgba(124, 111, 255, 0.04);
+}
+
+.textarea::placeholder {
+  color: var(--clr-hint);
+}
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+}

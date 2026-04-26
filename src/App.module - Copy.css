@@ -1,0 +1,130 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 48px 32px 80px;
+  width: 100%;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--clr-text);
+  letter-spacing: -1.5px;
+  margin-bottom: 18px;
+}
+
+.heroAccent {
+  background: linear-gradient(135deg, #7c6fff, #b06fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.heroSub {
+  font-size: 17px;
+  color: var(--clr-muted);
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Error */
+.errorBanner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 18px;
+  background: var(--clr-red-bg);
+  border: 1px solid rgba(240, 106, 106, 0.25);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  color: var(--clr-red);
+  margin-bottom: 16px;
+}
+
+/* Scan button */
+.scanBtn {
+  width: 100%;
+  padding: 17px;
+  background: linear-gradient(135deg, #5a4fff, #8c6fff);
+  border: none;
+  border-radius: var(--radius-md);
+  color: white;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s;
+  margin-bottom: 40px;
+  cursor: pointer;
+  box-shadow: 0 4px 24px rgba(124, 111, 255, 0.35);
+}
+
+.scanBtn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(124, 111, 255, 0.45);
+}
+
+.scanBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.scanBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Spinner */
+.spinner {
+  width: 18px; height: 18px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.resultsSection {
+  animation: fadeUp 0.4s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 24px;
+  font-size: 13px;
+  color: var(--clr-hint);
+  border-top: 1px solid var(--clr-border);
+}
+
+@media (max-width: 600px) {
+  .main { padding: 32px 16px 60px; }
+  .heroTitle { font-size: 34px; }
+}
